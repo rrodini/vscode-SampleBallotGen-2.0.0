@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="ERROR">
+  <Appenders>
+    <Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%-5level %c{1}:%M:%L - %msg%n" />
+      <!--
+ -->
+    </Console>
+  </Appenders>
+  <Loggers>
+    <!-- The Root logger can be controlled by the JVM argument -Dlog.level e.g. log.level=INFO
+    -->
+    <Root level="ERROR">
+      <AppenderRef ref="Console" />
+    </Root>
+    <!-- For deep logging in any package add the leve attribute below level="INFO"
+    -->
+    <Logger name="com.rodini.endorsementgen">
+    </Logger>
+  </Loggers>
+</Configuration>

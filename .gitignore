@@ -1,0 +1,12 @@
+# macOS Finder metadata
+.DS_Store
+
+# Build artifacts — fat jars rebuilt per module, change frequently
+*.jar
+
+# Generated ballots and distribution bundles — regenerate via the pipeline
+/_ballots/
+/_zips/
+
+# Runtime logs — overwritten on every run
+/_logs/

@@ -1,0 +1,9 @@
+specimen file:  /Users/robert/Documents/Sample Ballot Production/SampleBallotGen-2.0.0/_elections/2023-general/General-2023.pdf
+specimen pages: 462
+election info:  COMMONWEALTH OF PENNSYLVANIA, COUNTY OF CHESTER\nOFFICIAL MUNICIPAL ELECTION BALLOT\nNOVEMBER 7, 2023\n
+page1 col1 first line: for a new ballot.
+page1 col2 first line: Judge of the Court of Common Pleas
+page1 col3 first line: Sheriff
+page2 col1 first line: <various>
+page2 col2 first line: <various>
+page2 col3 first line: <various>

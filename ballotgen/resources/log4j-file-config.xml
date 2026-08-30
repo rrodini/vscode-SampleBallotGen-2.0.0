@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration name="BallotGen">
+  <Appenders>
+    <File name="BallotGen" fileName="../_logs/ballotgen.log">
+      <PatternLayout pattern="%-5level %c{1}:%M:%L - %msg%n" />
+      <RegexFilter regex="No subclass found for /word/media/hdphoto1.wdp; defaulting to binary" onMatch="DENY" onMismatch="ACCEPT" />
+      <Append>false</Append>
+      <!--
+ -->
+    </File>
+  </Appenders>
+  <Loggers>
+    <!-- The Root logger can be controlled by the JVM argument -Dlog.level e.g. log.level=INFO
+    -->
+    <Root level="INFO">
+      <AppenderRef ref="BallotGen" />
+    </Root>
+    <!-- For deep logging in any package add the level attribute below level="INFO"
+    -->
+    <Logger name="com.rodini.ballotgen">
+    </Logger>
+    <Logger name="com.rodini.ballotgen.generate">
+    </Logger>
+    <Logger name="com.rodini.ballotgen.endorsement">
+    </Logger>
+    <Logger name="com.rodini.ballotgen.placeholder">
+    </Logger>
+    <Logger name="com.rodini.ballotgen.writein">
+    </Logger>
+    <Logger name="com.rodini.ballotutils">
+    </Logger>
+    <Logger name="org.docx4j" level="OFF">
+    </Logger>
+  </Loggers>
+</Configuration>
